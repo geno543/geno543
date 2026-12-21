@@ -9,7 +9,7 @@ Electronic & Information Engineering at UESTC, Chengdu. I build AI systems end t
 
 <samp><a href="https://sahra.to">sahra</a> · <a href="https://www.linkedin.com/in/mohamed--abdelrahim/">linkedin</a> · <a href="mailto:Mohamedr7825@gmail.com">email</a> · <a href="https://www.eocs.net">eocs</a></samp>
 
-<a href="https://gitranks.com/profile/geno543"><picture><source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/geno543/rank.svg?theme=dark"><img src="https://gitranks.com/badge/user/geno543/rank.svg?theme=light" alt="geno543 on GitRanks: stars rank"></picture></a>&nbsp;&nbsp;<samp>#73 in Egypt</samp>
+<a href="https://gitranks.com/profile/geno543"><picture><source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/geno543/rank.svg?theme=dark"><img src="https://gitranks.com/badge/user/geno543/rank.svg?theme=light" alt="geno543 on GitRanks: stars rank"></picture></a>&nbsp;&nbsp;<samp>#60 in Egypt</samp>
 
 </div>
 
